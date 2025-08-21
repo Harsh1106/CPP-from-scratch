@@ -1,0 +1,7 @@
+this is an example of for ifstream.
+an
+b
+c
+d
+example
+for
